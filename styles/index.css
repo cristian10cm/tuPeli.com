@@ -1,0 +1,28 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000;
+  color: #000;
+  height: 100vh;
+  width: 100%;
+}
+
+.container-main {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+.container-main .header-peliculas {
+  width: 100%;
+}
+.container-main .header-peliculas img {
+  width: 250px;
+}
+
+/*# sourceMappingURL=index.css.map */

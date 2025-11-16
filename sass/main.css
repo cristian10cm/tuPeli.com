@@ -1,0 +1,435 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background-color: #000;
+  color: #000;
+  height: 100%;
+  width: 100%;
+}
+
+.footer-avisos {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  color: #ddd;
+  text-decoration: underline;
+  margin: auto;
+  width: 100%;
+}
+
+.footer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px 0 0;
+  background-color: rgb(0, 0, 0);
+  height: auto;
+  margin-top: 50px;
+}
+
+.footer-info {
+  color: #fff;
+  text-align: center;
+}
+
+button {
+  cursor: pointer;
+}
+
+.last {
+  position: relative;
+  width: 100%;
+  padding: 40px;
+  background-color: #000000;
+  font-size: 23px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.baner {
+  width: 100%;
+  height: 650px;
+}
+.baner .baner-img {
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.baner .baner-text {
+  position: relative;
+  color: #fff;
+  z-index: 1;
+  bottom: 120px;
+  left: 70px;
+  width: -moz-fit-content;
+  width: fit-content;
+  text-shadow: 0 10px 5px rgba(0, 0, 0, 0.5960784314);
+  display: inline-block;
+  font-size: 70px;
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  height: 90dvh;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  color: #fff;
+}
+.loading img {
+  width: 300px;
+  opacity: 0.5;
+}
+
+.container-main {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+.container-main .header-fanstasma {
+  width: 100%;
+  padding: 45px;
+}
+.container-main .header-peliculas {
+  z-index: 10;
+  width: 100%;
+  display: flex;
+  padding: 10px;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  justify-content: space-between;
+}
+.container-main .header-peliculas img {
+  width: 250px;
+}
+.container-main .header-peliculas .header-peliculas-links {
+  display: flex;
+  gap: 5px;
+}
+.container-main .header-peliculas .link {
+  height: -moz-fit-content;
+  height: fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  text-decoration: none;
+}
+.container-main .header-peliculas .link button {
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
+.container-main .header-peliculas .link button .button-icon {
+  font-size: 20px;
+}
+.container-main .header-peliculas .link button:hover {
+  background-color: #aaa;
+}
+.container-main .container-peliculas-list {
+  padding: 10px;
+  width: 100%;
+}
+.container-main .buscador {
+  max-width: 550px;
+}
+.container-main .buscador input {
+  border-radius: 5px;
+  width: 100%;
+  padding: 10px;
+}
+.container-main .peliculas-list-items {
+  width: 100%;
+  display: flex;
+  flex-wrap: nowrap;
+  overflow: auto;
+  padding: 10px;
+  gap: 30px;
+}
+.container-main .card {
+  display: flex;
+  flex-direction: column;
+}
+.container-main .card img {
+  height: 350px;
+  border-radius: 5px;
+}
+.container-main .card:hover {
+  scale: 1.01;
+  outline: 3px solid #fff;
+  border-radius: 5px;
+  outline-offset: 5px;
+}
+.container-main .scroll-class {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(136, 21, 172) transparent;
+}
+.container-main .container-peliculas-list-geners {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.container-main .container-peliculas-list-geners p {
+  font-size: 25px;
+  color: #fff;
+}
+.container-main .pelicula-selected {
+  width: 100%;
+  justify-content: center;
+  padding: 10px;
+  display: flex;
+  color: #fff;
+  gap: 30px;
+}
+.container-main .pelicula-selected .pelicula-selected-img {
+  height: 500px;
+  border-radius: 6px;
+}
+.container-main .pelicula-selected .pelicula-selected-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.container-main .pelicula-selected .pelicula-selected-info .pelicula-selected-info-title {
+  font-size: 50px;
+  text-shadow: 0 2px 5px rgba(255, 255, 255, 0.5960784314);
+}
+.container-main .pelicula-selected .pelicula-selected-info .pelicula-selected-info-items {
+  display: flex;
+  gap: 5px;
+  color: #aaa;
+}
+.container-main .pelicula-selected .pelicula-selected-info .pelicula-selected-info-items p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+.container-main .pelicula-selected .pelicula-selected-info .pelicula-selected-info-types {
+  display: flex;
+  gap: 5px;
+}
+.container-main .pelicula-selected .pelicula-selected-info .pelicula-selected-info-types p {
+  padding: 3px 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 1px solid #fff;
+}
+.container-main .pelicula-selected .pelicula-selected-info .pelicula-selected-info-types p:hover {
+  background-color: #444;
+}
+.container-main .pelicula-selected .pelicula-selected-info .pelicula-selected-info-description {
+  display: -webkit-box;
+  max-width: 800px;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.container-main .pelicula-selected .pelicula-selected-info .pelicula-selected-info-btn {
+  width: -moz-fit-content;
+  width: fit-content;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  border-radius: 5px;
+  align-items: center;
+  cursor: pointer;
+  justify-content: center;
+}
+.container-main .container-contactanos {
+  height: 90vh;
+  width: 100%;
+  display: flex;
+  padding: 10px;
+  background: url("../public/broly.jpg");
+  background-size: cover;
+}
+.container-main .container-contactanos .container-contactanos-form {
+  display: flex;
+  -webkit-backdrop-filter: blur(3px) invert(0.8);
+          backdrop-filter: blur(3px) invert(0.8);
+  padding: 30px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px 3px rgba(10, 10, 10, 0.5960784314);
+  margin: auto;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 600px;
+  width: 100%;
+}
+.container-main .container-contactanos .container-contactanos-form h1 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.container-main .container-contactanos .container-contactanos-form input, .container-main .container-contactanos .container-contactanos-form button {
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.login {
+  position: fixed;
+  z-index: 1000;
+  width: 100%;
+  height: 100dvh;
+  -webkit-backdrop-filter: blur(20px);
+          backdrop-filter: blur(20px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-container {
+  display: flex;
+  -webkit-backdrop-filter: blur(3px) invert(0.8);
+          backdrop-filter: blur(3px) invert(0.8);
+  padding: 30px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px 3px rgba(10, 10, 10, 0.5960784314);
+  margin: auto;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  max-width: 600px;
+  min-height: 400px;
+  position: relative;
+  width: 100%;
+}
+.login-container img {
+  height: 200px;
+  position: absolute;
+  top: -140px;
+}
+.login-container form {
+  display: flex;
+  padding: 30px;
+  border-radius: 5px;
+  margin: auto;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+.login-container h1 {
+  text-align: center;
+  color: #fff;
+}
+.login-container input, .login-container button {
+  padding: 10px;
+  border-radius: 5px;
+}
+.login-container .login-close {
+  align-self: end;
+  color: #fff;
+  font-size: 25px;
+  cursor: pointer;
+}
+.login-container .login-close:hover {
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  .baner {
+    height: 400px;
+  }
+  .baner .baner-text {
+    font-size: 40px;
+    bottom: 130px;
+    left: 20px;
+  }
+  .container-main .header-peliculas {
+    gap: 10px;
+    justify-content: center;
+  }
+  .container-main .header-peliculas img {
+    width: 200px;
+  }
+  .container-main .span-header {
+    display: none;
+  }
+  .container-main .pelicula-selected {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+  .container-main .pelicula-selected .pelicula-selected-img {
+    height: 400px;
+  }
+  .container-main .pelicula-selected .pelicula-selected-info-title {
+    font-size: 35px;
+  }
+  .container-main .card img {
+    height: 280px;
+  }
+  .login-container {
+    margin: 20px;
+    padding: 20px;
+  }
+  .login-container img {
+    height: 150px;
+    top: -100px;
+  }
+  .last {
+    padding: 20px;
+    font-size: 18px;
+    text-align: center;
+  }
+}
+@media (max-width: 480px) {
+  .baner {
+    height: 300px;
+    padding: 0;
+  }
+  .baner .baner-text {
+    font-size: 30px;
+    bottom: 100px;
+    max-width: 320px;
+    text-shadow: 0 10px 5px rgba(0, 0, 0, 0.768627451);
+    left: 15px;
+  }
+  .container-main .header-peliculas img {
+    width: 150px;
+  }
+  .container-main .pelicula-selected .pelicula-selected-img {
+    height: 300px;
+  }
+  .container-main .pelicula-selected .pelicula-selected-info-title {
+    font-size: 28px;
+  }
+  .container-main .card img {
+    height: 220px;
+  }
+  .container-main .container-contactanos {
+    height: auto;
+    min-height: 100vh;
+  }
+  .loading {
+    font-size: 24px;
+  }
+  .loading img {
+    width: 200px;
+  }
+}/*# sourceMappingURL=main.css.map */
